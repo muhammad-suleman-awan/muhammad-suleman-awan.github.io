@@ -30,6 +30,7 @@ header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:
 h1{font-size:clamp(36px,4.7vw,54px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
 header p{font-size:18.5px;margin:0 0 14px;color:#e3e9ff;max-width:52ch}
 header svg{width:100%;height:auto;display:block}
+.me{display:flex;align-items:center;gap:16px;margin-bottom:24px;color:#e3e9ff;font-size:16px;line-height:1.4}.me b{color:#fff;font-size:20px}.me img{flex:none;border-radius:50%;background:#fff;box-shadow:0 0 0 3px #fff}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;background:#fff;color:#14267a}
 .btn.o{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff99}
@@ -66,14 +67,15 @@ footer{background:var(--blue);color:#d3dcff;font-size:15px;padding-block:0 32px}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><div class="w"><a href="#top"><b>Muhammad Suleman</b></a><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+<nav aria-label="Main"><div class="w"><a href="#top"><b>Muhammad Suleman</b></a><div><a href="#work">Work</a><a class="x" href="#ai">AI</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
 
 <header id="top"><div class="w">
 <div>
+<div class="me"><img src="photo.jpg" width="96" height="96" alt="Portrait of Muhammad Suleman"><div><b>Muhammad Suleman</b><br>.NET software engineer, Lahore, Pakistan</div></div>
 <h1>I turn Excel workbooks and legacy systems into tested .NET applications</h1>
-<p>I'm Muhammad Suleman, a .NET software engineer in Lahore, Pakistan, with over 4 years of experience in C#, ASP.NET Core, SQL Server, Angular and React.</p>
+<p>I have over 4 years of experience in C#, ASP.NET Core, SQL Server, Angular and React, and I use Claude Code in my daily development work.</p>
 <p>Available from early 2027 for remote roles, or relocation with visa sponsorship.</p>
-<div class="btns"><a class="btn" href="Muhammad_Suleman_CV.pdf">Download my CV</a><a class="btn o" href="mailto:mmsulemanawan@gmail.com">Email me</a></div>
+<div class="btns"><a class="btn" href="Muhammad_Suleman_CV.pdf">Download my CV</a><a class="btn o" href="mailto:mmsulemanawan@gmail.com">Email me</a><a class="btn o" href="tel:+923070711229">Call me</a></div>
 </div>
 <svg viewBox="0 0 600 470" role="img" aria-label="Illustration: a spreadsheet becoming a desktop application that shows a steel building frame, a parts list and passing tests">
 <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdcff"/><stop offset="1" stop-color="#f3f6ff"/></linearGradient></defs>
@@ -153,7 +155,16 @@ footer{background:var(--blue);color:#d3dcff;font-size:15px;padding-block:0 32px}
 <div><h3>Check against real output</h3><p>I run automated tests that compare the new results with the original ones, so differences show up early.</p></div>
 </div></div></section>
 
-<section id="experience" class="t"><div class="w">
+<section id="ai" class="t"><div class="w">
+<h2>Developing with Claude and AI tools</h2>
+<p class="lead">I use AI to work through legacy code faster. I stay responsible for the result, so what it produces is reviewed and tested.</p>
+<div class="two">
+<div><h3>Claude Code and Cursor</h3><p>I use them to analyse old VBA code, draft tests and write documentation, then check the results against real Excel output.</p></div>
+<div><h3>MCP and shared skills</h3><p>My current team's project connects Claude Code to Jira through the Model Context Protocol (MCP), with shared skills for repeatable work.</p></div>
+<div><h3>AI and machine learning</h3><p>I completed the Certified Artificial Intelligence Developer Program (PIAIC, 2023) and built a handwriting recognition system with TensorFlow.</p></div>
+</div></div></section>
+
+<section id="experience"><div class="w">
 <h2>Experience</h2>
 <dl>
 <dt>Jan 2026 – present</dt><dd><b>Software Engineer – .NET Desktop Applications</b><br>Tech Implement, Lahore</dd>
@@ -163,7 +174,7 @@ footer{background:var(--blue);color:#d3dcff;font-size:15px;padding-block:0 32px}
 <dt>Aug 2018 – Oct 2022</dt><dd><b>Bachelor's degree, Computer Science</b><br>University of Gujrat, taught in English, CGPA 3.37</dd>
 </dl></div></section>
 
-<section id="skills"><div class="w">
+<section id="skills" class="t"><div class="w">
 <h2>Skills</h2>
 <dl>
 <dt>Backend</dt><dd>C#, .NET 8, .NET Framework, ASP.NET Core, Web API, Entity Framework Core, REST APIs, Node.js</dd>
@@ -171,15 +182,16 @@ footer{background:var(--blue);color:#d3dcff;font-size:15px;padding-block:0 32px}
 <dt>Front end and desktop</dt><dd>Angular, React, TypeScript, JavaScript, WPF (MVVM), WinForms</dd>
 <dt>Testing</dt><dd>xUnit, NUnit, Moq, golden-file testing</dd>
 <dt>Cloud and tools</dt><dd>AWS, Azure DevOps, Jenkins, IIS, Nginx, Git, GitLab, Jira</dd>
-<dt>Also</dt><dd>Excel/VBA migration, Python, Claude Code, Cursor</dd>
+<dt>AI tools</dt><dd>Claude Code, Cursor, working with MCP-connected tools, Python, TensorFlow</dd>
+<dt>Also</dt><dd>Excel/VBA migration</dd>
 <dt>Languages</dt><dd>English (professional working proficiency), Urdu (native)</dd>
 </dl></div></section>
 </main>
 
 <section id="contact" class="end"><div class="w">
 <h2>Hiring, or have a workbook to replace?</h2>
-<p class="lead">Email is the quickest way to reach me. I'm open to remote roles worldwide, relocation with visa sponsorship, and freelance Excel/VBA conversions.</p>
-<div class="btns"><a class="btn" href="mailto:mmsulemanawan@gmail.com">mmsulemanawan@gmail.com</a><a class="btn o" href="https://www.linkedin.com/in/msuleman555">LinkedIn profile</a><a class="btn o" href="Muhammad_Suleman_CV.pdf">Download my CV</a></div>
+<p class="lead">Email or call me. I'm open to remote roles worldwide, relocation with visa sponsorship, and freelance Excel/VBA conversions.</p>
+<div class="btns"><a class="btn" href="mailto:mmsulemanawan@gmail.com">mmsulemanawan@gmail.com</a><a class="btn o" href="tel:+923070711229">+92 307 0711229</a><a class="btn o" href="https://www.linkedin.com/in/msuleman555">LinkedIn profile</a><a class="btn o" href="Muhammad_Suleman_CV.pdf">Download my CV</a></div>
 </div></section>
 <footer><div class="w">Muhammad Suleman, Lahore, Pakistan</div></footer>
 </body></html>
