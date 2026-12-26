@@ -118,7 +118,7 @@ footer{background:var(--blue);color:#d3dcff;font-size:15px;padding-block:0 32px}
 
 <section id="work" class="t"><div class="w">
 <h2>Selected work</h2>
-<p class="lead">The professional systems are private, so I describe them here without company data, code or screenshots.</p>
+<p class="lead">My work for employers is private, so I describe it without company data, code or screenshots. The Excel MCP server is my own project, and its code is public.</p>
 
 <article class="case"><div><h3>E-Shipper: from Excel/VBA to .NET 8</h3><p class="m">Tech Implement<br>Oct 2026 – present</p></div><div>
 <p><b>The problem.</b> A metal-building manufacturer prepared its shop-floor parts lists in a large Excel workbook driven by VBA macros.</p>
@@ -131,6 +131,13 @@ footer{background:var(--blue);color:#d3dcff;font-size:15px;padding-block:0 32px}
 <p><b>What I did.</b> I moved those rules into C# services and checked them with automated tests.</p>
 <ul><li>Added support for both SQL Server and encrypted SQLite</li><li>Added multi-building jobs and per-user audit fields</li><li>Integrated SSRS contract reports through a WebView2 viewer</li><li>Fixed high-DPI and Remote Desktop scaling in the WinForms interface</li></ul>
 <p class="k"><b>Built with</b> C# 12, .NET 8, EF Core 8, T-SQL, SQLite, SSRS, WinForms, NUnit, Moq</p></div></article>
+
+<article class="case"><div><h3>Excel MCP server</h3><p class="m">Personal project<br>Dec 2026</p></div><div>
+<p><b>The problem.</b> Before an old workbook can be replaced, someone has to find out what its formulas do.</p>
+<p><b>What I did.</b> I built a read-only MCP server that lets Claude open a workbook and explain how it calculates its results. I developed it with Claude Code.</p>
+<ul><li>Six tools to read cells, find formulas and trace a result back to its inputs</li><li>Opens files only inside one chosen folder, and never changes them</li><li>45 automated tests, including some that call the running server over MCP</li></ul>
+<p class="k"><b>Built with</b> C#, .NET 10, MCP C# SDK, ClosedXML, xUnit</p>
+<p><a href="https://github.com/muhammad-suleman-awan/excel-mcp-server">View the code on GitHub</a></p></div></article>
 
 <article class="case"><div><h3>Inventory, maintenance and POS systems</h3><p class="m">Cure Partners<br>Dec 2023 – Sep 2025</p></div><div>
 <p>Business applications for a food and animal safety client, from the database to the user interface.</p>
@@ -160,7 +167,7 @@ footer{background:var(--blue);color:#d3dcff;font-size:15px;padding-block:0 32px}
 <p class="lead">I use AI to work through legacy code faster. I stay responsible for the result, so what it produces is reviewed and tested.</p>
 <div class="two">
 <div><h3>Claude Code and Cursor</h3><p>I use them to analyse old VBA code, draft tests and write documentation, then check the results against real Excel output.</p></div>
-<div><h3>MCP and shared skills</h3><p>My current team's project connects Claude Code to Jira through the Model Context Protocol (MCP), with shared skills for repeatable work.</p></div>
+<div><h3>Model Context Protocol (MCP)</h3><p>I built an <a href="https://github.com/muhammad-suleman-awan/excel-mcp-server">Excel MCP server in C#</a>. My current team's project also connects Claude Code to Jira through MCP.</p></div>
 <div><h3>AI and machine learning</h3><p>I completed the Certified Artificial Intelligence Developer Program (PIAIC, 2023) and built a handwriting recognition system with TensorFlow.</p></div>
 </div></div></section>
 
@@ -182,7 +189,7 @@ footer{background:var(--blue);color:#d3dcff;font-size:15px;padding-block:0 32px}
 <dt>Front end and desktop</dt><dd>Angular, React, TypeScript, JavaScript, WPF (MVVM), WinForms</dd>
 <dt>Testing</dt><dd>xUnit, NUnit, Moq, golden-file testing</dd>
 <dt>Cloud and tools</dt><dd>AWS, Azure DevOps, Jenkins, IIS, Nginx, Git, GitLab, Jira</dd>
-<dt>AI tools</dt><dd>Claude Code, Cursor, working with MCP-connected tools, Python, TensorFlow</dd>
+<dt>AI tools</dt><dd>Claude Code, Cursor, MCP server development in C#, Python, TensorFlow</dd>
 <dt>Also</dt><dd>Excel/VBA migration</dd>
 <dt>Languages</dt><dd>English (professional working proficiency), Urdu (native)</dd>
 </dl></div></section>
